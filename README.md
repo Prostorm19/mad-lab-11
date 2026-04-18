@@ -1,17 +1,15 @@
-# mad_lab_11
+# My First Flutter App
 
-A new Flutter project.
+A simple Flutter application built for MCA Sem 2 - Mobile Application Development.
 
-## Getting Started
+## Features
+- Counter button
+- Clean Material 3 UI
 
-This project is a starting point for a Flutter application.
+## Installation
+1. Download the APK from the Releases section
+2. Enable "Install from unknown sources" on your Android device
+3. Install and run
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Developer
+Pratham Parmar | MCA Sem 2 | Roll No. A037
